@@ -47,3 +47,7 @@ graph TD
 
 ## 🤝 Contributing
 Contributions addressing performance improvements to the Genetic Algorithm fitness function are encouraged.
+
+## ?? Future Roadmap & Enhancements
+- **Supply Chain Weather Ingress**
+- **Replace the Genetic Algorithm's static selection mechanism with a specialized Reinforcement Learning agent (PPO)**
